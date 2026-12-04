@@ -1,11 +1,11 @@
 id = "tql"
 name = "TQL"
 description = "Zed extension for the Tenzir Query Language (TQL)."
-version = "0.4.20"
+version = "0.4.21"
 schema_version = 1
 authors = ["Tenzir <engineering@tenzir.com>"]
 repository = "https://github.com/tenzir/zed-tql"
 
 [grammars.tql]
 repository = "https://github.com/tenzir/tree-sitter-tql"
-commit = "6b0fc943230ddb1b6c9c6fcbb3fd3e2d499bc36f"
+commit = "ee34f433e42dfe9222b26c9b75172fee18f8dfac"
